@@ -32,4 +32,5 @@ Got obsessed with this idea of creating "white" light when I saw the LED passed 
 To get some form of further diffusion, I also used copier paper to wrap around the LEDs, then stuck them into a table tennis ball, that kinda worked? Haha!
 
 [Link to Video](https://drive.google.com/file/d/1XjpLvxgI9XJYQI3BUKKam2tewVqpUc5h/view?usp=sharing)
+[Link to Code](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/blob/main/week1/interruptibleledfade.ino)
 ***
