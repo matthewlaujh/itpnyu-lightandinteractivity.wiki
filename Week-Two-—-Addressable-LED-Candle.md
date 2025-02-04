@@ -36,4 +36,13 @@ BUT! That brings me to my next property that I wanted to mimic, so I had this re
 [Link to Candle Inspiration Video](https://drive.google.com/file/d/1nxW5Vlx0-fDD_d8z6wGx22ZdbnqF1wie/view?usp=sharing)<br>
 [Link to Candle Inspiration 2 Video](https://drive.google.com/file/d/1Yruf2O3g9WzmAzE6FO5Sdo-HUQHBLtbo/view?usp=sharing)<br>
 [Link to Code]()
+
+Convex Lens
+![](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/blob/ee973dde28199b8fb890d898d88c1df6d1fbdca4/week2/itpnyu-lightandinteractivity-weektwo-addressableledcandle-convexlenswithblocker.JPG)
+
+Tiny Convex Lenses
+![](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/blob/ee973dde28199b8fb890d898d88c1df6d1fbdca4/week2/itpnyu-lightandinteractivity-weektwo-addressableledcandle-smallconvexlenses.JPG)
+
+White Lampshade version spilling light
+![](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/blob/ee973dde28199b8fb890d898d88c1df6d1fbdca4/week2/itpnyu-lightandinteractivity-weektwo-addressableledcandle-whiteshade.JPG)
 ***
