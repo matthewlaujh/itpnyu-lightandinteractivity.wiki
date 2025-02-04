@@ -1,4 +1,4 @@
-# Week One
+# Week Two
 
 **Weekly Observation Assignment: Lighting Moment**<br><br>
 _Take a photo or video, or choose a pre-existing photo or painting of a scene. Post it online. Describe the quality of the light, and the composition of the light.  Describe the sources, the directions, the colors, the focus, and any other property you can discern. Your description should be 1-2 paragraphs, about 1-300 words. Include the location, time, and date. If it’s the work of another person, cite your sources._
@@ -13,7 +13,9 @@ _Do one of these every week. Use the notes in the syllabus schedule as a guide i
 
 _Early morning, exterior._
 
-To be added.
+![](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/blob/ee973dde28199b8fb890d898d88c1df6d1fbdca4/week2/itpnyu-lightandinteractivity-weektwo-lightingmoment.JPG)
+
+This moment is very on theme with the candle I made, The sunlight was really strong one day and casting hard shadows because of the items I had on my windowsill, but I noticed something interested. I had this glass lemonade jar that I repurposed to put some dried flowers in and it was doing this thing. It had the hard shadow of the bottle, but there was also like "refraction" of light due to what I'm assuming is because of the shape, type of glass and patterns on the bottle, creating this somewhat liquid-like line texture.
 
 ***
 **Writing Response:**<br><br>
