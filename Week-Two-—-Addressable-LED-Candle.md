@@ -15,7 +15,7 @@ _Early morning, exterior._
 
 ![](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/blob/ee973dde28199b8fb890d898d88c1df6d1fbdca4/week2/itpnyu-lightandinteractivity-weektwo-lightingmoment.JPG)
 
-This moment is very on theme with the candle I made, The sunlight was really strong one day and casting hard shadows because of the items I had on my windowsill, but I noticed something interested. I had this glass lemonade jar that I repurposed to put some dried flowers in and it was doing this thing. It had the hard shadow of the bottle, but there was also like "refraction" of light due to what I'm assuming is because of the shape, type of glass and patterns on the bottle but also because of the flowers in the there too? just this hodgepodge of different factors, creating this somewhat liquid-like line texture.
+This moment is very on theme with the candle I made, The sunlight was really strong one morning and casting hard shadows because of the items I had on my windowsill, but I noticed something interested. I had this glass lemonade jar that I repurposed to put some dried flowers in and it was doing this thing. It had the hard shadow of the bottle, but there was also like "refraction" of light due to what I'm assuming is because of the shape, type of glass and patterns on the bottle but also because of the flowers in the there too? just this hodgepodge of different factors, creating this somewhat liquid-like line texture.
 
 ***
 **Writing Response:**<br><br>
