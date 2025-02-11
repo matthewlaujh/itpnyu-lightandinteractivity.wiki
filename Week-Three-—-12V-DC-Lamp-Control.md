@@ -13,7 +13,9 @@ _Do one of these every week. Use the notes in the syllabus schedule as a guide i
 
 __
 
-![]()
+![](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/blob/1aff2eb7a3a122bd6edfdc87a7370f1a3db32d9a/week3/itpnyu-lightandinteractivity-weekthree-lightingmoment.JPG)
+
+Hmm snow looks like a pretty good diffuser here? Was out the other day when it started snowing and cause I like to stare into lights, I started staring at the street lamp as the snow fell around it. And it was just interesting to look at how far the light "travelled" (assuming snow falls consistently across a plane, which it probably doesn't but just thinking about it simply), it was interesting to see that sort of gradient visualized from the light source as it moved away from the starting point.
 
 ***
 **Assignment:**<br><br>
