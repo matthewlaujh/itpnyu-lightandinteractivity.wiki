@@ -1,4 +1,4 @@
-# Week Two
+# Week Three
 
 **Weekly Observation Assignment: Lighting Moment**<br><br>
 _Take a photo or video, or choose a pre-existing photo or painting of a scene. Post it online. Describe the quality of the light, and the composition of the light.  Describe the sources, the directions, the colors, the focus, and any other property you can discern. Your description should be 1-2 paragraphs, about 1-300 words. Include the location, time, and date. If it’s the work of another person, cite your sources._
@@ -38,5 +38,10 @@ Domes are hard to print especially since I was trying to use the spiral vase tec
 
 [Link to Lamp Shade Options Video](https://drive.google.com/file/d/1W4Br3hzgOS8igESF1ajwIHLshq2SE_mN/view?usp=sharing)<br>
 [Link to Lamp Mount Features Video](https://drive.google.com/file/d/1Zua8PAzZXDbyD4qjqP_L2uKbDU7oL1Ys/view?usp=sharing)<br>
-[Link to Code]()
+[Link to Code](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/blob/b0dc0ce2fb1f27f7932045edaad194c85be31f48/week3/12vdclampcontroller.ino)
+
+Domes are hard to print:
+![](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/blob/b0dc0ce2fb1f27f7932045edaad194c85be31f48/week3/itpnyu-lightandinteractivity-weekthree-12vdclampcontrol-domesarehardtoprint-2.JPG)
+
+![](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/blob/b0dc0ce2fb1f27f7932045edaad194c85be31f48/week3/itpnyu-lightandinteractivity-weekthree-12vdclampcontrol-domesarehardtoprint-1.JPG)
 ***
