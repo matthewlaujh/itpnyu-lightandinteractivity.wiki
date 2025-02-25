@@ -15,6 +15,8 @@ _4-hour time-lapse video. Capture an interior space that’s part of your everyd
 
 __
 
+Revisited a previous lighting moment of where the sun hits my flower vase on my windowsill that created the caustic reflection effect to see the movement (was hoping it could look like waves moving). And it kind of did? That was kind of nice.
+
 [Link to Timelapse](https://drive.google.com/file/d/10Ftm5ifPlJ2XGm2bNbbpZ4uanPeGrsdZ/view?usp=sharing)
 
 ***
