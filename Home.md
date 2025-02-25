@@ -4,4 +4,4 @@
 
 ### [Week Two — Addressable LED Candle](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/wiki/Week-Two-%E2%80%94-Addressable-LED-Candle)
 
-### [Week Two — 12V DC Lamp Control](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/wiki/Week-Three-%E2%80%94-12V-DC-Lamp-Control)
+### [Week Three — 12V DC Lamp Control](https://github.com/matthewlaujh/itpnyu-lightandinteractivity/wiki/Week-Three-%E2%80%94-12V-DC-Lamp-Control)
