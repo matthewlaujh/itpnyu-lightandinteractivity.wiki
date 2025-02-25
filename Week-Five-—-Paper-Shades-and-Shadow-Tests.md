@@ -15,7 +15,7 @@ _4-hour time-lapse video. Capture an interior space that’s part of your everyd
 
 __
 
-Pending upload — working on it now.
+[Link to Timelapse](https://drive.google.com/file/d/10Ftm5ifPlJ2XGm2bNbbpZ4uanPeGrsdZ/view?usp=sharing)
 
 ***
 **Assignment:**<br><br>
